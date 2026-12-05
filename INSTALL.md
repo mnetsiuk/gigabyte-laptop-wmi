@@ -2,7 +2,7 @@
 
 ## How to install
 
-For all methods, you must copy `aorus-laptop.conf` to `/etc/modules-load.d/` so the kernel module is loaded on boot automatically.
+The module declares the alias of the Gigabyte WMI method (`wmi:ABBC0F6F-8EA1-11D1-00A0-C90629100000`), so udev loads it on boot by itself once it is installed. Copying `aorus-laptop.conf` to `/etc/modules-load.d/` is no longer needed; it only forces an earlier, serial load from `systemd-modules-load` and slows down boot.
 
 ### Method 1: Using DKMS
 

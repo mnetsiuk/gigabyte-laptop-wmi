@@ -32,6 +32,9 @@ MODULE_VERSION(GIGABYTE_LAPTOP_VERSION);
 #define WMI_METHOD_WMBC "ABBC0F6F-8EA1-11D1-00A0-C90629100000" // Seems to only return values
 #define WMI_METHOD_WMBD "ABBC0F75-8EA1-11D1-00A0-C90629100000" // Will probably do most of the work.
 
+/* Let udev load the module when the firmware exposes the WMBC method (wmi:<GUID> modalias). */
+MODULE_ALIAS("wmi:" WMI_METHOD_WMBC);
+
 /* WMI method arguments */
 // Not supported by Aero 14 W
 #define GPU_QBOOST       0x51
