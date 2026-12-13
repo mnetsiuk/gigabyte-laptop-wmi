@@ -14,4 +14,4 @@ The `pwmX` values use the usual HWMON range of 0-255: the driver scales the embe
 
 ## Temperature
 
-All `tempX_input` nodes are read-only, and all values are in Celsius * 1000 (so `sensors` can read it correctly). Channel 1 is for CPU, channel 2 is for GPU, and channel 3 is for the motherboard.
+All `tempX_input` nodes are read-only, and all values are in Celsius * 1000 (so `sensors` can read it correctly). Channel 1 is for CPU, channel 2 is for GPU, and channel 3 is the temperature the EC runs the fans by (`FTP1` in the DSDT). On an AORUS 5 SE it follows the CPU degree for degree; the Aero 15's DSDT calls it the motherboard temperature.
